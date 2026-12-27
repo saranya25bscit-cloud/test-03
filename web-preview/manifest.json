@@ -1,0 +1,11 @@
+{
+  "name": "Listenly — English Listening Practice",
+  "short_name": "Listenly",
+  "description": "24 real-life English listening topics, 5 stories, smart multi-level quizzes, audio playback, and progress tracking.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#4F46E5",
+  "orientation": "portrait-primary",
+  "icons": []
+}
